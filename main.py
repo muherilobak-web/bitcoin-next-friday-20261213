@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 ENTRY_TEXT = (
-    "BTC $49,240 on Friday Dec 18: crowded net-short futures force "
+    "BTC $49,240 on Friday Dec 18: lingering net-short futures force "
     "short covering through $48,493 resistance, but the intact "
     "downtrend caps the squeeze."
 )
